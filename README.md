@@ -12,9 +12,11 @@ When it is ambiguous what time system is being referenced (e.g., earth years or 
 
 One Artonan day is approximately twenty-six earth hours (ch 27).  Hence, twelve Artonan days is roughly thirteen earth days.
 
+Twelve Artonan days make one Artonan week (ch 70).  They alternate nine workdays with three days of weekend (ch 320).
+
 One Artonan year is approximately fifteen earth months (ch 101).  Hence, four Artonan years is roughly five earth years.
 
-Twelve Artonan days make one Artonan week (ch 70).  They appear to alternate nine workdays with three days of weekend.
+Artonan centuries have been referenced (ch 38, 327), but it is not perfectly unambiguous that they mean 100 Artonan years (~125 earth years).  We know that at least some events of note happen on nine Artonan year cycles (ch 110), so it's possible that "century" is a poor translation for 81 Artonan years (~100 earth years).
 
 Artonans age somewhat slower than humans.  A sixteen-earth-years-old Artonan is at roughly the same developmental stage as a twelve-earth-years-old human (ch 107).  I assume that this ratio of developmental ages holds at least until adulthood.
 
